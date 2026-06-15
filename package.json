@@ -4,13 +4,20 @@
   "description": "A beginner-friendly Node.js AI agent that answers questions from a PDF using retrieval augmented generation.",
   "type": "module",
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "chat": "node src/index.js",
     "check": "node --check src/index.js && node --check src/pdf.js && node --check src/chunk.js && node --check src/embeddings.js && node --check src/retriever.js"
   },
   "dependencies": {
     "@google/genai": "^1.0.0",
     "dotenv": "^16.4.7",
-    "pdf-parse": "^1.1.1"
+    "lucide-react": "^0.400.0",
+    "next": "^14.2.3",
+    "pdf-parse": "^1.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "engines": {
     "node": ">=18"
